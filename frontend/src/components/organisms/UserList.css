@@ -1,0 +1,27 @@
+.users-list {
+  margin-top: 30px;
+}
+
+.users-list h3 {
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.no-users {
+  text-align: center;
+  color: #fff;
+  padding: 40px;
+  font-size: 1.1rem;
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .users-grid {
+    grid-template-columns: 1fr;
+  }
+}

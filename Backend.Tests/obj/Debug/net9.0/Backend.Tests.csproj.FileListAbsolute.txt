@@ -1,0 +1,7 @@
+/Users/oliver/my-app/Backend.Tests/bin/Debug/net9.0/.msCoverageSourceRootsMapping_Backend.Tests
+/Users/oliver/my-app/Backend.Tests/bin/Debug/net9.0/CoverletSourceRootsMapping_Backend.Tests
+/Users/oliver/my-app/Backend.Tests/obj/Debug/net9.0/Backend.Tests.csproj.AssemblyReference.cache
+/Users/oliver/my-app/Backend.Tests/obj/Debug/net9.0/Backend.Tests.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oliver/my-app/Backend.Tests/obj/Debug/net9.0/Backend.Tests.AssemblyInfoInputs.cache
+/Users/oliver/my-app/Backend.Tests/obj/Debug/net9.0/Backend.Tests.AssemblyInfo.cs
+/Users/oliver/my-app/Backend.Tests/obj/Debug/net9.0/Backend.Tests.csproj.CoreCompileInputs.cache

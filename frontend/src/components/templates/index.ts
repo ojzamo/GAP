@@ -1,0 +1,1 @@
+export { UserManagementTemplate } from './UserManagementTemplate';

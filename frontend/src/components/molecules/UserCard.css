@@ -1,0 +1,65 @@
+.user-card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.user-card:hover {
+  background-color: #f9f9f9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.user-card.searched {
+  border: 2px solid #00bcd4;
+  background-color: #e0f7fa;
+}
+
+.user-card.searched:hover {
+  background-color: #b2ebf2;
+}
+
+.user-info {
+  margin-bottom: 15px;
+}
+
+.user-info h4 {
+  margin: 0 0 10px 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.user-email {
+  color: #646cff;
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+.user-phone {
+  color: #666;
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+.user-id {
+  color: #00bcd4;
+  font-weight: 600;
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+.user-created {
+  color: #999;
+  font-size: 0.85rem;
+  margin: 10px 0 0 0;
+}
+
+.user-actions {
+  display: flex;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid #e0e0e0;
+}
